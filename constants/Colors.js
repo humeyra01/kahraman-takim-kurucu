@@ -1,3 +1,4 @@
+// Uygulama renk paleti ve kişisel takım kuralları
 export const Colors = {
     background: '#0B132B', // Ana koyu lacivert arka plan
     card: '#1C2541',       // Kart arka planı
