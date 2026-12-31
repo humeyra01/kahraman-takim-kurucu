@@ -1,3 +1,4 @@
+// Takım state yönetimi, API çekimi ve AsyncStorage işlemleri
 import React from 'react';
 import { View, Text, Image, Pressable, ScrollView, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
